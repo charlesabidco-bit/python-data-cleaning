@@ -1,0 +1,45 @@
+building_class_category_code,building_class_category,property_type
+01,One Family Dwellings,One family
+02,Two Family Dwellings,Two family
+03,Three Family Dwellings,Three family
+04,Tax Class 1 Condos,Condo
+05,Tax Class 1 Vacant Land,Other
+06,Tax Class 1 - Other,Other
+07,Rentals - Walkup Apartments,Rental building
+08,Rentals - Elevator Apartments,Rental building
+09,Coops - Walkup Apartments,Co-op
+10,Coops - Elevator Apartments,Co-op
+11,Special Condo Billing Lots,Other
+12,Condos - Walkup Apartments,Condo
+13,Condos - Elevator Apartments,Condo
+14,Rentals - 4-10 Unit,Rental building
+15,Condos - 2-10 Unit Residential,Condo
+16,Condos - 2-10 Unit With Commercial Unit,Condo
+17,Condo Coops,Co-op
+21,Office Buildings,Commercial and other
+22,Store Buildings,Commercial and other
+25,Luxury Hotels,Commercial and other
+26,Other Hotels,Commercial and other
+27,Factories,Commercial and other
+28,Commercial Condos,Commercial and other
+29,Commercial Garages,Commercial and other
+30,Warehouses,Commercial and other
+31,Commercial Vacant Land,Commercial and other
+32,Hospital And Health Facilities,Commercial and other
+33,Educational Facilities,Commercial and other
+34,Theatres,Commercial and other
+35,Indoor Public And Cultural Facilities,Commercial and other
+36,Outdoor Recreational Facilities,Commercial and other
+37,Religious Facilities,Commercial and other
+38,Asylums And Homes,Commercial and other
+39,Transportation Facilities,Commercial and other
+40,Selected Governmental Facilities,Commercial and other
+41,Tax Class 4 - Other,Commercial and other
+42,Condo Cultural/Medical/Educational/Etc,Commercial and other
+43,Condo Office Buildings,Commercial and other
+44,Condo Parking,Commercial and other
+45,Condo Hotels,Commercial and other
+46,Condo Store Buildings,Commercial and other
+47,Condo Non-Business Storage,Commercial and other
+48,Condo Terraces/Gardens/Cabanas,Commercial and other
+49,Condo Warehouses/Factory/Indus,Commercial and other
